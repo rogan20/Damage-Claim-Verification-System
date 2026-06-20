@@ -1,0 +1,8 @@
+You are given an image and asked to identify visible objects, damages, and parts. Provide a JSON with fields:
+- visible_object
+- visible_issue_type
+- object_part
+- severity
+- confidence
+
+Only return JSON.

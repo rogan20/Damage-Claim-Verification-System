@@ -1,0 +1,51 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+
+# Distribution/build
+build/
+dist/
+
+# Logs and runtime files
+logs/
+*.log
+output.csv
+output_new.csv
+output_test.csv
+output_sample_main.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local folders and archives
+__MACOSX/
+claims.zip
+
+# Environment variables
+.env
+.env.*
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates

@@ -1,0 +1,12 @@
+You are given a customer conversation describing a damage claim. Extract the following fields as JSON:
+- object_type: the main object being claimed (e.g., car, phone, package)
+- claimed_issue_type: the type of damage (e.g., dent, scratch, crack)
+- object_part: the part/location of the damage (e.g., front bumper, screen)
+
+Only return JSON. If a field is uncertain, set it to null.
+
+Conversation:
+
+"""
+{conversation}
+"""
