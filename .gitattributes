@@ -1,0 +1,15 @@
+# Enforce normalized line endings for text files
+* text=auto
+
+# Explicit text handling for common file types
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
